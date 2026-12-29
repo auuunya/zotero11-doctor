@@ -1,0 +1,11 @@
+{
+  "manifest_version": 2,
+  "name": "Legacy",
+  "version": "0.1",
+  "applications": {
+    "zotero": {
+      "id": "legacy@example.com",
+      "strict_max_version": "*"
+    }
+  }
+}
