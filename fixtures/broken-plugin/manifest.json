@@ -1,0 +1,11 @@
+{
+  "manifest_version": 2,
+  "name": "Broken",
+  "version": "1.0",
+  "applications": {
+    "zotero": {
+      "id": "broken@example.com",
+      "strict_max_version": "7.*"
+    }
+  }
+}
